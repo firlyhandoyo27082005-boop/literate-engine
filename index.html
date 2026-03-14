@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pesan Untuk Kamu ❤️</title>
+
+<style>
+body{
+    text-align:center;
+    font-family:Arial;
+    background:#ffe6f0;
+}
+
+h1{
+    margin-top:100px;
+}
+
+button{
+    padding:15px 30px;
+    font-size:18px;
+    margin:10px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    border-radius:10px;
+}
+
+#no{
+    background:#ccc;
+    border:none;
+    border-radius:10px;
+    position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Maukah Kamu Jadi Pacarku? ❤️</h1>
+
+<button id="yes" onclick="iya()">Iya ❤️</button>
+<button id="no" onmouseover="lari()">Tidak</button>
+
+<script>
+
+function iya(){
+    alert("Yeay! Sekarang kamu resmi jadi pacarku ❤️");
+}
+
+function lari(){
+    let x = Math.random()*window.innerWidth;
+    let y = Math.random()*window.innerHeight;
+
+    document.getElementById("no").style.left = x + "px";
+    document.getElementById("no").style.top = y + "px";
+}
+
+</script>
+
+</body>
+</html>
